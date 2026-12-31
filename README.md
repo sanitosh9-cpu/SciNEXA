@@ -14,6 +14,6 @@ images/          Logos, photos, client logos, module slides
 In `index.html`, replace `YOUR_FORM_ID` in the form `action` with your Formspree form ID.
 
 ## Items to review before launch
-- Email info@teracliq.com, website www.teracliq.com, LinkedIn handle and phone numbers are still the Teracliq originals.
+- Email info@scinexa.in, website www.scinexa.in, LinkedIn handle and phone numbers are still the SciNEXA originals.
 - "Since 2001 / 22+ Years", "20+ Happy Clients" and the client-logo strip.
 - Privacy Policy / Terms of Service links point to "#".
